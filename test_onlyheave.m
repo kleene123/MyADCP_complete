@@ -1,0 +1,1 @@
+R = test_heave_only_fun('D:\MatlabProject\MyADCPproject_complete\out_seastates\sd2_001_Hs3.99_Tp8.58_s0.037_th254_g2.85.mat');
